@@ -1,0 +1,39 @@
+body {
+    background-color: skyblue;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    margin: 0px;
+}
+
+h1 {
+    color:navy;
+}
+
+a {
+    color:white;
+    background: color #1976d2;;
+
+}
+
+a:hover{
+    background-color: blue;
+}
+
+body.Enendu{
+    background-color: #e64343;
+}
+body.Goodness{
+    background-color: #ccb4f1;;
+}
+
+body.Excel{
+    background-color: rgba(165, 61, 42, 0.815);
+}
+
+body.Ibeh{
+    background-color: rgba(47, 211, 233, 0.76);
+}
+
+.card {
+    text-decoration: none;
+}    
